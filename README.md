@@ -1,18 +1,12 @@
-<div align="center">
+<h1 align="center">张素齐 · Zhang Suqi</h1>
 
-# 张素齐 · Zhang Suqi
+<p align="center"><b>把五千年的符号系统，做成能握在手里的东西</b></p>
 
-### 把五千年的符号系统，做成能握在手里的东西
-
-`板材制造` · `中医与易学研究` · `独立产品设计`
-
-</div>
+<p align="center"><code>板材制造</code> · <code>中医出海</code> · <code>易学研究</code> · <code>独立产品设计</code></p>
 
 ---
 
-<div align="center">
-<img src="assets/compass.png" width="380" alt="中医罗盘">
-</div>
+<p align="center"><img src="assets/compass.png" width="380" alt="中医罗盘"></p>
 
 ## 壹 · 中医罗盘
 
@@ -26,21 +20,16 @@
 - 教学演示的直观教具
 - 传统文化爱好者的收藏级礼品
 
-<div align="center">
-
-### [→ 在线版：TCM Pattern Compass · 免费使用](https://tcmcompass204.com/)
-
-`26 项观察` · `34 个证型` · `61 首古籍粥方` · `74 个穴位` · `中英双语` · `可离线运行`
-
-</div>
+<p align="center">
+  <a href="https://tcmcompass204.com/"><b>→ 在线版：TCM Pattern Compass · 免费使用</b></a><br>
+  <code>26 项观察</code> · <code>34 个证型</code> · <code>61 首古籍粥方</code> · <code>74 个穴位</code> · <code>中英双语</code> · <code>可离线运行</code>
+</p>
 
 > 看得懂的人不用解释，看不懂的人会一直看。
 
 ---
 
-<div align="center">
-<img src="assets/cards-fronts.jpg" width="460" alt="I Ching Poker Cards 牌面">
-</div>
+<p align="center"><img src="assets/cards-fronts.jpg" width="460" alt="I Ching Poker Cards 牌面"></p>
 
 ## 贰 · 易经扑克牌 · I Ching Poker Cards
 
@@ -64,9 +53,43 @@
 
 > 你打的是牌，读的是时间。
 
-<div align="center">
-<img src="assets/cards-back.jpg" width="420" alt="I Ching Poker Cards 牌背">
-</div>
+<p align="center"><img src="assets/cards-back.jpg" width="420" alt="I Ching Poker Cards 牌背"></p>
+
+- 渠道：`Etsy` · `Kickstarter`
+- $39.99 · 全球包邮 · 只卖实体，不做数字版
+
+---
+
+## 叁 · 丽泽斋 · LiZe Zhai Wellness
+
+**不是又一份养生清单。是一套能把互相矛盾的养生信息筛干净的框架。**
+
+面向英语市场的东方养生教育体系，六层阶梯：从免费入门，到完整体系。
+
+| | 只讲什么 | 不讲什么 |
+|---|---|---|
+| 内容边界 | 经典古方、体质辨识、食疗与起居 | 诊疗、开方、疗效承诺 |
+| 交付形态 | 分主题学习包、可打印练习册 | 一对一诊断 |
+
+- 六阶体系：`L0` 免费入门 → `L1` → `L2` → `L3` → `L4` → `L5` 订阅
+- 中英双语，先讲清楚，再讲深
+- 合规优先：教育定位，不做医疗宣称
+
+> 信息不缺，缺的是坐标。
+
+---
+
+## 肆 · 丽泽斋 · 卦师
+
+**问得具体，答得才具体。**
+
+姓名卦、道星择日、值年卦——三套取数体系，各管各的问题。
+
+- **姓名卦**：名字里藏着的那一卦
+- **道星择日**：哪一天、哪个时辰、往哪个方向
+- **值年卦**：这一年该往哪用力
+
+> 只交结论，不表演推导过程。
 
 ---
 
@@ -81,10 +104,11 @@
 
 ---
 
-<div align="center">
+## 合作 / 订购 / 交流
 
-**合作 / 订购 / 交流**：欢迎开 Issue，或直接留言。
+| 想做什么 | 怎么找我 |
+|---|---|
+| 免费试用中医罗盘 | [tcmcompass204.com](https://tcmcompass204.com/) |
+| 买扑克牌 / 课程合作 / 择日咨询 | 开一个 Issue，或直接在 Discussions 留言 |
 
-<sub>本仓库为个人展示页，产品图片版权归本人所有。</sub>
-
-</div>
+<p align="center"><sub>本仓库为个人展示页，产品图片与文案版权归本人所有。核心方法不在此公开。</sub></p>
