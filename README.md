@@ -30,7 +30,7 @@
 ---
 
 <p align="center">
-  <img src="assets/cards-duo.jpg" width="460" alt="I Ching Poker Cards · 大王与小王的八卦与干支纹样">
+  <img src="assets/cards-set.jpg" width="500" alt="I Ching Poker Cards · 大王小王与春夏秋冬四季牌的八卦干支纹样">
 </p>
 
 ## 贰 · 易经扑克牌 · I Ching Poker Cards
