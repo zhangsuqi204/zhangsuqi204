@@ -29,34 +29,21 @@
 
 ---
 
-<p align="center"><img src="assets/cards-fronts.jpg" width="460" alt="I Ching Poker Cards 牌面"></p>
+<p align="center">
+  <img src="assets/cards-joker.jpg" width="180" alt="I Ching Poker Cards · Joker">
+  <img src="assets/cards-spring.jpg" width="180" alt="I Ching Poker Cards · Spring">
+  <img src="assets/cards-autumn.jpg" width="180" alt="I Ching Poker Cards · Autumn">
+</p>
 
 ## 贰 · 易经扑克牌 · I Ching Poker Cards
 
 **54 张牌。133 个符号。一套完整的时间编码。**
 
-五千年智慧被压缩进一副标准尺寸的扑克牌里：
-
-| 系统 | 落在哪里 |
-|---|---|
-| 64 卦 | 牌面主图与卦变序列 |
-| 十二地支 | 花色与牌点编码 |
-| 二十四节气 | 四季牌面 |
-| 六十甲子 | 排列次序 |
-| 阴阳 | 红为阳，黑为阴 |
-
-牌背是一整幅水墨《阴符经》《阳符经》。翻过来，是一张画；翻过去，是一本历法。
-
-- 54 张 · 63 × 88 mm · 310 gsm 亚麻纹纸 · 礼盒装
-- 全球包邮
-- 三种用法：当扑克打 / 当中国哲学入门 / 起一卦看看当下
+64 卦 · 十二地支 · 二十四节气 · 六十甲子 · 红阳黑阴 · 牌背一整幅水墨
 
 > 你打的是牌，读的是时间。
 
-<p align="center"><img src="assets/cards-back.jpg" width="420" alt="I Ching Poker Cards 牌背"></p>
-
-- 渠道：`Etsy` · `Kickstarter`
-- $39.99 · 全球包邮 · 只卖实体，不做数字版
+<p align="center"><code>310 gsm 亚麻纹纸</code> · <code>63 × 88 mm</code> · <code>礼盒装</code> · <code>$39.99</code> · <code>全球包邮</code><br><code>Etsy</code> · <code>Kickstarter</code></p>
 
 ---
 
