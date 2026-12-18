@@ -2,7 +2,7 @@
 
 <p align="center"><b>把五千年的符号系统，做成能握在手里的东西</b></p>
 
-<p align="center"><code>板材制造</code> · <code>中医出海</code> · <code>易学研究</code> · <code>独立产品设计</code></p>
+<p align="center"><code>中医出海</code> · <code>易学研究</code> · <code>东方符号系统</code> · <code>独立产品设计</code></p>
 
 ---
 
